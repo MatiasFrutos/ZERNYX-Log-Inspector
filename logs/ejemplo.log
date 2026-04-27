@@ -1,0 +1,8 @@
+﻿[2026-04-27 10:00:01] INFO Sistema iniciado correctamente
+[2026-04-27 10:01:15] INFO Conexion establecida desde 192.168.1.25
+[2026-04-27 10:03:20] WARNING Disco principal al 85%
+[2026-04-27 10:05:44] ERROR No se pudo conectar con la camara 192.168.1.80
+[2026-04-27 10:06:12] INFO Usuario tecnico conectado desde 10.0.0.15
+[2026-04-27 10:08:33] WARN Latencia elevada en red interna
+[2026-04-27 10:11:02] ERROR Servicio de backup detenido inesperadamente
+[2026-04-27 10:12:55] INFO Proceso finalizado
